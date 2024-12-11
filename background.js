@@ -1,0 +1,1 @@
+//handling self-destruction
