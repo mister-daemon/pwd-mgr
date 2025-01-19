@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Ninja Password Manager",
+  "description": "A secure password manager with Ninja Mode to auto-delete passwords.",
+  "version": "1.0",
+  "icons": {
+    "48": "assets/icon.png"
+  },
+  "permissions": ["storage", "activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "assets/icon.png"
+  }
+}
