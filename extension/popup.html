@@ -1,0 +1,96 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secure Password Manager</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="unlock-screen">
+    <h1>Unlock Manager</h1>
+    <input type="password" id="master-password" placeholder="Enter Master Password">
+    <button id="unlock">Unlock</button>
+    <p id="error-message" class="error"></p>
+</div>
+
+<div id="manager" class="hidden">
+    <div class="tabs">
+        <button class="tab-button active" data-tab="login">Login</button>
+        <button class="tab-button" data-tab="cards">Cards</button>
+        <button class="tab-button" data-tab="identity">Identity</button>
+        <button class="tab-button" data-tab="notes">Notes</button>
+        <button class="tab-button" data-tab="ssh">SSH Keys</button>
+    </div>
+
+    <div id="login" class="tab-content active">
+        <h2>Saved Logins</h2>
+        <input type="text" id="login-website" placeholder="Website">
+        <input type="text" id="login-username" placeholder="Username">
+        <input type="password" id="login-password" placeholder="Password">
+        <input type="number" id="login-expiry" placeholder="Expiry in minutes">
+        <button id="save-login">Save Login</button>
+        <div id="login-list"></div>
+    </div>
+
+    <div id="cards" class="tab-content">
+        <h2>Card Passwords</h2>
+        <form id="cards-form">
+            <label for="card-number">Card Number:</label>
+            <input type="text" id="card-number" placeholder="Card Number">
+            
+            <label for="card-expiry">Expiry Date:</label>
+            <input type="month" id="card-expiry" placeholder="Expiry Date">
+            
+            <label for="card-cvv">CVV:</label>
+            <input type="text" id="card-cvv" maxlength="3" placeholder="CVV">
+            
+            <button type="submit" id="save-card">Save Card</button>
+        </form>
+    </div>
+
+    <div id="identity" class="tab-content">
+        <h2>Identity</h2>
+        <form id="identity-form">
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" placeholder="Full Name">
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Email">
+            
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" placeholder="Phone">
+            
+            <button type="submit" id="save-identity">Save Identity</button>
+        </form>
+    </div>
+
+    <div id="notes" class="tab-content">
+        <h2>Notes</h2>
+        <form id="notes-form">
+            <label for="note-title">Title:</label>
+            <input type="text" id="note-title" placeholder="Title">
+            
+            <label for="note-content">Content:</label>
+            <textarea id="note-content" placeholder="Content"></textarea>
+            
+            <button type="submit" id="save-note">Save Note</button>
+        </form>
+    </div>
+
+    <div id="ssh" class="tab-content">
+        <h2>SSH Keys</h2>
+        <form id="ssh-form">
+            <label for="ssh-key-title">Title:</label>
+            <input type="text" id="ssh-key-title" placeholder="Title">
+            
+            <label for="ssh-key">SSH Key:</label>
+            <textarea id="ssh-key" placeholder="SSH Key"></textarea>
+            
+            <button type="submit" id="save-ssh">Save SSH Key</button>
+        </form>
+    </div>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
