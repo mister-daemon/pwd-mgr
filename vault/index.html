@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LastPass Vault</title>
+<link rel="stylesheet" href="styles.css">
+<!-- Font Awesome CDN for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<div class="container">
+<!-- Sidebar -->
+<aside class="sidebar">
+    <div class="sidebar-header">
+    <button class="collapse-btn">☰</button>
+    <h1 class="logo">LastPass</h1>
+    </div>
+    <nav class="menu">
+    <ul>
+        <li class="active">
+        <i class="fas fa-home"></i>
+        <span>All Items</span>
+        </li>
+        <li>
+        <i class="fas fa-share-alt"></i>
+        <span>Sharing Center</span>
+        </li>
+        <li>
+        <i class="fas fa-key"></i>
+        <span>Passwords</span>
+        </li>
+        <li>
+        <i class="fas fa-sticky-note"></i>
+        <span>Notes</span>
+        </li>
+        <li>
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Addresses</span>
+        </li>
+        <li>
+        <i class="fas fa-credit-card"></i>
+        <span>Payment Cards</span>
+        </li>
+        <li>
+        <i class="fas fa-university"></i>
+        <span>Bank Accounts</span>
+        </li>
+    </ul>
+    </nav>
+    <div class="sidebar-footer">
+    <ul>
+        <li>
+        <i class="fas fa-shield-alt"></i>
+        <span>Security Dashboard</span>
+        </li>
+        <li>
+        <i class="fas fa-user-shield"></i>
+        <span>Emergency Access</span>
+        </li>
+        <li>
+        <i class="fas fa-cog"></i>
+        <span>Account Settings</span>
+        </li>
+        <li>
+        <i class="fas fa-tools"></i>
+        <span>Advanced Options</span>
+        </li>
+        <li>
+        <i class="fas fa-question-circle"></i>
+        <span>Help</span>
+        </li>
+    </ul>
+    </div>
+</aside>
+
+<!-- Main Content -->
+<main class="main-content">
+    <!-- Top Navigation Bar -->
+    <header class="top-nav">
+    <input type="text" placeholder="Search my vault" class="search-bar">
+    <div class="user-info">
+        <span class="user-email">alexxanderalt@gmail.com</span>
+        <span class="user-status">Premium Trial User</span>
+    </div>
+    </header>
+
+    <div id="main-content">
+        <!-- Welcome Section -->
+    <div id="welcome-section">
+        <h2>Welcome to your vault!</h2>
+        <p>
+        When you save something in LastPass, it appears here. Passwords, payment cards, 
+        driver's license... You save it, the vault stores it.
+        </p>
+        <div class="action-cards">
+        <div class="action-card" id="add-password">
+            <img src="https://via.placeholder.com/50" alt="Add Password">
+            <div>
+            <h3>Add your first password</h3>
+            <p>Every great LastPass journey begins with a single password. Try it!</p>
+            </div>
+        </div>
+        <div class="action-card" id="import-passwords">
+            <img src="https://via.placeholder.com/50" alt="Import Passwords">
+            <div>
+            <h3>Import your existing passwords</h3>
+            <p>Save time. Import your passwords from another service.</p>
+            </div>
+        </div>
+        <div class="action-card" id="add-extension">
+            <img src="https://via.placeholder.com/50" alt="Add Extension">
+            <div>
+            <h3>Add LastPass extension to your browser</h3>
+            <p>This lets you save and then fill passwords automatically.</p>
+            </div>
+        </div>
+        </div>
+    </div>
+    
+    <!-- Import Passwords Section (Hidden by Default) -->
+    <div id="import-passwords-section" style="display: none;">
+        <button id="back-button">← Back</button>
+        <h2>Import your passwords to LastPass</h2>
+        <p class="subtitle">Export & upload</p>
+        <p>Get a file containing your exported passwords and then upload it to LastPass.</p>
+    
+        <div class="import-container">
+        <!-- Step 1 -->
+        <div class="step">
+            <div class="step-header">
+            <span class="step-number">1</span>
+            <h3>Create a custom password file</h3>
+            </div>
+            <p>
+            To make sure you enter your data in a way that LastPass can understand, follow 
+            <a href="#" class="link">this template</a> to create a custom password file.
+            </p>
+            <p>
+            For detailed instructions, 
+            <a href="#" class="link">visit the LastPass Help Center</a>.
+            </p>
+        </div>
+    
+        <!-- Step 2 -->
+        <div class="step">
+            <div class="step-header">
+            <span class="step-number">2</span>
+            <h3>Upload the exported file to LastPass</h3>
+            </div>
+            <div class="upload-box">
+            <img src="https://via.placeholder.com/100" alt="Upload Icon">
+            <p>Drag your exported CSV password file here</p>
+            <p>
+                or <a href="#" class="link">browse your computer</a> to choose the file
+            </p>
+            </div>
+        </div>
+        </div>
+    
+        <!-- Submit Button -->
+        <button class="btn-import">Review and import &rarr;</button>
+    </div>
+    </div>
+    
+
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
