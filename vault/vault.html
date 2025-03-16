@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LastPass Vault</title>
 <link rel="stylesheet" href="styles.css">
+
 <!-- Font Awesome CDN for icons -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
@@ -14,7 +15,7 @@
 <aside class="sidebar">
     <div class="sidebar-header">
     <button class="collapse-btn">☰</button>
-    <h1 class="logo">LastPass</h1>
+    <h1 class="logo">NinjaVault</h1>
     </div>
     <nav class="menu">
     <ul>
@@ -96,7 +97,8 @@
         <div class="action-cards">
 
     <!-- Add password-->
-<div class="action-card" id="add-password" onclick="togglePopup()">
+<div class="action-card" id="add-password" onclick="togglePopup();">
+
 
             <img src="https://via.placeholder.com/50" alt="Add Password">
             <div>
@@ -151,7 +153,9 @@
             <span class="step-number">2</span>
             <h3>Upload the exported file to LastPass</h3>
             </div>
-            <div class="upload-box">
+        <div class="upload-box">
+        <input type="file" id="csv-file-input" accept=".csv" style="display: none;"> <!-- Add file input for CSV -->
+
             <img src="https://via.placeholder.com/100" alt="Upload Icon">
             <p>Drag your exported CSV password file here</p>
             <p>
@@ -163,6 +167,12 @@
     
         <!-- Submit Button -->
         <button class="btn-import">Review and import &rarr;</button>
+    </div>
+
+    <!-- Display Saved Passwords -->
+    <div>
+        <h2>Saved Passwords</h2>
+        <ul id="password-list"></ul> <!-- List to display saved passwords -->
     </div>
     </div>
     
@@ -184,6 +194,7 @@
 </div>
 
 </div>
-<script src="script.js"></script>
+<script type="module" src="script.js"></script>
+
 </body>
 </html>
