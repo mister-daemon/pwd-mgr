@@ -94,7 +94,10 @@
         driver's license.. You save it, the vault stores it.
         </p>
         <div class="action-cards">
-        <div class="action-card" id="add-password">
+
+    <!-- Add password-->
+<div class="action-card" id="add-password" onclick="togglePopup()">
+
             <img src="https://via.placeholder.com/50" alt="Add Password">
             <div>
             <h3>Add your first password</h3>
@@ -164,7 +167,22 @@
     </div>
     
 
-</main>
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <!-- <span class="close" onclick="closePopup()">&times;</span> -->
+        <h2>Add Password</h2>
+        <p>Select a type of password to store:</p>
+        <ul>
+            <li onclick="showForm('card')">Card</li>
+            <li onclick="showForm('login')">Logins</li>
+            <li onclick="showForm('identity')">Identity</li>
+            <li onclick="showForm('notes')">Notes</li>
+            <li onclick="showForm('ssh')">SSH</li>
+        </ul>
+        <div id="form-container"></div>
+    </div>
+</div>
+
 </div>
 <script src="script.js"></script>
 </body>
