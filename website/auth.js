@@ -3,7 +3,7 @@ function signIn() {
     const password = document.getElementById('password').value;
 
 // Dummy credentials
-if (email === 'nv@g.com' && password === 'nin') {
+if (email === 'ninjavaultofficial@gmail.com' && password === 'ninja') {
     // Redirect to vault.html
     window.location.href = '../vault/vault.html';
 }

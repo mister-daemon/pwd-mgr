@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LastPass Vault</title>
+<title>NinjaVault Vault</title>
 <link rel="stylesheet" href="styles.css">
 
 <!-- Font Awesome CDN for icons -->
@@ -81,7 +81,7 @@
     <header class="top-nav">
     <input type="text" placeholder="Search my vault" class="search-bar">
     <div class="user-info">
-        <span class="user-email">alexxanderalt@gmail.com</span>
+        <span class="user-email">ninjavaultofficial@gmail.com</span>
         <span class="user-status">Premium Trial User</span>
     </div>
     </header>
@@ -91,21 +91,30 @@
     <div id="welcome-section">
         <h2>Welcome to your vault!</h2>
         <p>
-        When you save something in LastPass, it appears here. Passwords, payment cards, 
+        When you save something in NinjaVault, it appears here. Passwords, payment cards, 
         driver's license.. You save it, the vault stores it.
         </p>
         <div class="action-cards">
 
     <!-- Add password-->
 <div class="action-card" id="add-password" onclick="togglePopup();">
+    <button data-modal-target="#modal">Open Modal</button>
+<div class="modal" id="modal">
+<div class="modal-header">
+    <div class="title"><h3>Add your first password</h3></div>
+    <button data-close-button class="close-button">&times;</button>
+</div>
+<div class="modal-body">
+    <img src="https://via.placeholder.com/50" alt="Add Password">
+    <div>
+    <h3></h3>
+    <p>Every great NinjaVault journey begins with a single password. Try it!</p>
+    </div>
+</div>
+</div>
+</div>
+<div id="overlay"></div>
 
-
-            <img src="https://via.placeholder.com/50" alt="Add Password">
-            <div>
-            <h3>Add your first password</h3>
-            <p>Every great LastPass journey begins with a single password. Try it!</p>
-            </div>
-        </div>
         <div class="action-card" id="import-passwords">
             <img src="https://via.placeholder.com/50" alt="Import Passwords">
             <div>
@@ -116,7 +125,7 @@
         <div class="action-card" id="add-extension">
             <img src="https://via.placeholder.com/50" alt="Add Extension">
             <div>
-            <h3>Add LastPass extension to your browser</h3>
+            <h3>Add NinjaVault extension to your browser</h3>
             <p>This lets you save and then fill passwords automatically.</p>
             </div>
         </div>
@@ -126,9 +135,9 @@
     <!-- Import Passwords Section (Hidden by Default) -->
     <div id="import-passwords-section" style="display: none;">
         <button id="back-button">← Back</button>
-        <h2>Import your passwords to LastPass</h2>
+        <h2>Import your passwords to NinjaVault</h2>
         <p class="subtitle">Export & upload</p>
-        <p>Get a file containing your exported passwords and then upload it to LastPass.</p>
+        <p>Get a file containing your exported passwords and then upload it to NinjaVault.</p>
     
         <div class="import-container">
         <!-- Step 1 -->
@@ -138,12 +147,12 @@
             <h3>Create a custom password file</h3>
             </div>
             <p>
-            To make sure you enter your data in a way that LastPass can understand, follow 
+            To make sure you enter your data in a way that NinjaVault can understand, follow 
             <a href="#" class="link">this template</a> to create a custom password file.
             </p>
             <p>
             For detailed instructions, 
-            <a href="#" class="link">visit the LastPass Help Center</a>.
+            <a href="#" class="link">visit the NinjaVault Help Center</a>.
             </p>
         </div>
     
@@ -151,7 +160,7 @@
         <div class="step">
             <div class="step-header">
             <span class="step-number">2</span>
-            <h3>Upload the exported file to LastPass</h3>
+            <h3>Upload the exported file to NinjaVault</h3>
             </div>
         <div class="upload-box">
         <input type="file" id="csv-file-input" accept=".csv" style="display: none;"> <!-- Add file input for CSV -->
