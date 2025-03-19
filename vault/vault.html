@@ -98,18 +98,25 @@
 
     <!-- Add password-->
 <div class="action-card" id="add-password" onclick="togglePopup();">
+    <i class="fas fa-key"></i>
+    <div class="title"><h3>Add your first password</h3></div>
     <button data-modal-target="#modal">Open Modal</button>
 <div class="modal" id="modal">
 <div class="modal-header">
-    <div class="title"><h3>Add your first password</h3></div>
     <button data-close-button class="close-button">&times;</button>
 </div>
 <div class="modal-body">
-    <img src="https://via.placeholder.com/50" alt="Add Password">
     <div>
-    <h3></h3>
-    <p>Every great NinjaVault journey begins with a single password. Try it!</p>
-    </div>
+        <h2>Add Password</h2>
+            <!-- <span class="close" onclick="closePopup()">&times;</span> -->
+            <p>Select a type of password to store:</p>
+            <ul>
+                <li onclick="showForm('card')">Card</li>
+                <li onclick="showForm('login')">Logins</li>
+                <li onclick="showForm('identity')">Identity</li>
+                <li onclick="showForm('notes')">Notes</li>
+                <li onclick="showForm('ssh')">SSH</li>
+            </ul>
 </div>
 </div>
 </div>
@@ -187,18 +194,7 @@
     
 
 <div id="popup" class="popup">
-    <div class="popup-content">
-        <!-- <span class="close" onclick="closePopup()">&times;</span> -->
-        <h2>Add Password</h2>
-        <p>Select a type of password to store:</p>
-        <ul>
-            <li onclick="showForm('card')">Card</li>
-            <li onclick="showForm('login')">Logins</li>
-            <li onclick="showForm('identity')">Identity</li>
-            <li onclick="showForm('notes')">Notes</li>
-            <li onclick="showForm('ssh')">SSH</li>
-        </ul>
-        <div id="form-container"></div>
+    
     </div>
 </div>
 
