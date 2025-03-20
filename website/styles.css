@@ -253,10 +253,21 @@
   }
   
 
-  .media{
-    height: 100%;
-    border-left: 40px;    
-
+  .social{
+    height: 100px;
+    padding-left: 37px;
+}
+.design{
+  height: 100px;
+  padding-left: 30px;
+}
+.marketing{
+  height: 100px;
+  padding-left: 17px;
+}
+.development{
+  height: 100px;
+  padding-left: 35px;
 }
 .siguphtml{
   margin: 0;
@@ -264,7 +275,7 @@
   text-align: center;
 
 }
-.auth{ 
+.signup{ 
   text-align: center;
   font-family: "Poppins", serif;
   min-height: 100vh;
@@ -274,7 +285,7 @@
   overflow: hidden;
 }
 
-.authwrapper{
+.signupwrapper{
   box-sizing: border-box;
   background-color: var(--base-color);
   height: 100vh;
@@ -310,16 +321,16 @@ form > div{
 }
 
 form label{
-  flex-shrink: 0;
-  height: 50px;
-  width: 50px;
-  background-color: var(--input-color);
-  fill: var(--base-color);
-  color: var(--base-color);
-  border-radius: 10px 0 0 10px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+   flex-shrink: 0;
+   height: 50px;
+   width: 50px;
+   background-color: var(--input-color);
+   fill: var(--base-color);
+   color: var(--base-color);
+   border-radius: 10px 0 0 10px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
 }
 
 form input{
@@ -353,7 +364,7 @@ form input::placeholder{
   opacity: 1;
 }
 
-button{
+ button{
   margin-top: 10px;
   border: none;
   border-radius: 1000px;
@@ -369,7 +380,7 @@ button{
 button:hover{
   background-color: var(--text-color);
 }
-button:focus{
+ button:focus{
 outline: none;
 background-color: var(--text-color);
 }
@@ -379,7 +390,7 @@ a{
 }
 
 @media(max-width: 1100px){
-  .authwrapper{
+  .signupwrapper{
     width: min(600px, 100%);
     border-radius: 0;
   }

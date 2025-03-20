@@ -1,0 +1,185 @@
+<html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NinjaVault Homepage</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    
+    </head>
+    <body>
+        <!-- Header -->
+        <header class="border-bottom bg-white">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container">
+                    <a class="navbar-brand d-flex align-items-center" href="index.html">
+                        <svg class="logo me-2" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="currentColor" stroke="currentColor" stroke-width="2"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        NinjaVault
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+                            <li class="nav-item"><a class="nav-link" href="aboutus.html">AboutUS</a></li>
+                        </ul>
+                        <div class="d-flex gap-3">
+                            <a href="signin.html"> <button class="btn btn-primary">Signin</button></a>
+                            <a href="signup.html"><button class="btn btn-primary">Sign Up</button></a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            
+    <div class="container">
+    <section class="password-features">
+        <h1>Eliminate password frustration</h1>
+        
+        <div class="features-grid">
+            <!-- Feature 1 -->
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class='bx bx-user-circle'></i>
+                </div>
+                <h2>Put your digital life on autopilot</h2>
+                <p>Automate password creation, saving, and typing so you can focus on more important tasks.</p>
+            </div>
+            
+            <!-- Feature 2 -->
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class='bx bx-share-alt'></i>
+                </div>
+                <h2>Unlock seamless sharing</h2>
+                <p>Securely share passwords with colleagues or family members with one click, to streamline access and collaboration.</p>
+            </div>
+            
+            <!-- Feature 3 -->
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class='bx bx-shield-quarter'></i>
+                </div>
+                <h2>Avoid weak, reused passwords</h2>
+                <p>Our password manager generates strong, unique passwords for your accounts – and remembers every one for you.</p>
+            </div>
+            
+            <!-- Feature 4 -->
+            <div class="feature-item feature-wide">
+                <div class="feature-icon">
+                    <i class='bx bx-devices'></i>
+                </div>
+                <h2>Never get locked out again</h2>
+                <p>Access your passwords from anywhere, on any device, to ensure you can log in to important accounts anytime.</p>
+            </div>
+        </div>
+    </section>
+    
+    
+
+<style>
+    /* Additional styles that complement your existing CSS */
+    .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+    
+    .password-features {
+        padding: 60px 0;
+        text-align: center;
+    }
+    
+    .password-features h1 {
+        margin-bottom: 50px;
+        color: var(--text-color);
+    }
+    
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        margin-bottom: 50px;
+    }
+    
+    .feature-item {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 30px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+    }
+    
+    .feature-item:hover {
+        transform: translateY(-5px);
+    }
+    
+    .feature-wide {
+        grid-column: span 3;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .feature-icon {
+        width: 80px;
+        height: 80px;
+        background-color: var(--primary-hover);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px;
+    }
+    
+    .feature-icon i {
+        font-size: 40px;
+        color: var(--primary-color);
+    }
+    
+    .feature-item h2 {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+        color: var(--text-color);
+    }
+    
+    .feature-item p {
+        color: #666;
+        line-height: 1.6;
+    }
+    
+    @media (max-width: 992px) {
+        .features-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        
+        .feature-wide {
+            grid-column: span 2;
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .features-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .feature-wide {
+            grid-column: span 1;
+        }
+    }
+</style>

@@ -10,31 +10,63 @@
     
     <link rel="stylesheet" href="styles.css">
 </head>
-<body class="auth"> 
-<div id="signin-form">
-    <div class="authwrapper">
-    <h1>Sign In</h1>
-<form>
+<body class="signup">
+    <header class="border-bottom bg-white">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <svg class="logo me-2" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="currentColor" stroke="currentColor" stroke-width="2"/>
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    NinjaVault
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+                        <li class="nav-item"><a class="nav-link" href="aboutus.html">AboutUS</a></li>
+                    </ul>
+                    <div class="d-flex gap-3">
+                        <a href="signin.html"> <button class="btn btn-primary">Signin</button></a>
+                        <a href="signup.html"><button class="btn btn-primary">Sign Up</button></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
     
-    <div>
-    <label for="email-input">
-        <spam>@</spam>
-        </label>
-    <input type="email" id="email" placeholder="email" required>
+    <div class="signupwrapper">
+        <h1>Sign in</h1>
+        <form id="loginForm">
+            <div>
+                <label for="email-input">
+                    <spam>@</spam>
+                </label>
+                <input required type="email" id="email-input" name="email-input" placeholder="email">
+            </div>
+            <div>
+                <label for="password-input">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" ><path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm240-200q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80Z"/></svg>
+                </label>
+                <input required type="password" id="password-input" name="password-input" placeholder="password">
+            </div>
+            
+            <div id="error-message" class="text-danger" style="display: none; margin-bottom: 10px;">
+                Invalid username or password
+            </div>
+            
+            <button type="buttom">Sign in</button>
+        </form>
+        <p>Don't have an Account?<a href="signup.html">Sign up</a></p>
     </div>
-    <div>
-    <label for="firstpassword-input">
-        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" ><path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm240-200q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80Z"/></svg>
-    </label>
-    <input type="password" id="password" placeholder="password" required>
-    </div>
-    
-<button type="button" onclick="signIn()">Sign in</button>
 
-</form>
-    <p>Don't have an Account?<a href="signup.html">Sign up</a></p>
-    </div>
-</div>
+   
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-<script src="auth.js"></script>
 </html>
