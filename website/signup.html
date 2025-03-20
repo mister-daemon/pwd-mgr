@@ -41,32 +41,40 @@
     </header>
        <div class="signupwrapper">
         <h1>Sign up</h1>
-    <form>
+    <form onsubmit="event.preventDefault(); signUp();">
+
        <div>
-        <label for="firstname-input">
+        <label for="first-name">
+
             <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Z"/></svg>
             </label>
-        <input type="text" name="first-name" placeholder="Firstname">
-       </div>
-       <div>
-        <label for="email-input">
-            <spam>@</spam>
-            </label>
-        <input required type="email" name="email-input" placeholder="email">
-       </div>
-       <div>
-        <label for="firstpassword-input">
+        <input type="text" id="first-name" name="first-name" placeholder="Firstname">
+
+    </div>
+    <div>
+    <label for="email">
+
+        <spam>@</spam>
+        </label>
+    <input required type="email" id="email" name="email" placeholder="email">
+
+    </div>
+    <div>
+        <label for="password">
+
             <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" ><path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm240-200q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80Z"/></svg>
         </label>
-        <input required type="password" name="password-input" placeholder="password">
-       </div>
-        <div>
-            <label for="repeate-password-input">
-                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" ><path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm240-200q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80Z"/></svg>
-            </label>
-        <input required type="password" name="repeate-password-input" placeholder="repeate password">
-       </div>
-       <button type="submit">Signup</button>
+        <input required type="password" id="password" name="password" placeholder="password">
+
+    </div>
+    <div>
+        <label for="repeat-password-input">
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" ><path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm240-200q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80Z"/></svg>
+        </label>
+    <input required type="password" id="repeat-password" name="repeat-password" placeholder="repeat password">
+
+    </div>
+    <button type="submit">Signup</button>
     </form>
         <p>Already have an Account?<a href="signin.html">Sign-in</a></p>
     
