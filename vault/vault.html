@@ -21,51 +21,27 @@
     <ul>
         <li class="active">
         <i class="fas fa-home"></i>
-        <span>All Items</span>
-        </li>
-        <li>
-        <i class="fas fa-share-alt"></i>
-        <span>--</span>
+        <span>Dashboard</span>
         </li>
         <li>
         <i class="fas fa-key"></i>
         <span>Passwords</span>
         </li>
         <li>
-        <i class="fas fa-sticky-note"></i>
-        <span>Notes</span>
-        </li>
-        <li>
-        <i class="fas fa-map-marker-alt"></i>
-        <span>Addresses</span>
-        </li>
-        <li>
         <i class="fas fa-credit-card"></i>
         <span>Payment Cards</span>
         </li>
         <li>
-        <i class="fas fa-university"></i>
-        <span>--</span>
+        <i class="fas fa-sticky-note"></i>
+        <span>Secure Notes</span>
         </li>
     </ul>
     </nav>
     <div class="sidebar-footer">
     <ul>
         <li>
-        <i class="fas fa-shield-alt"></i>
-        <span>--</span>
-        </li>
-        <li>
-        <i class="fas fa-user-shield"></i>
-        <span>--</span>
-        </li>
-        <li>
         <i class="fas fa-cog"></i>
-        <span>Account Settings</span>
-        </li>
-        <li>
-        <i class="fas fa-tools"></i>
-        <span>--</span>
+        <span>Settings</span>
         </li>
         <li>
         <i class="fas fa-question-circle"></i>
@@ -99,17 +75,20 @@
     <!-- Add password-->
 <div class="action-card" id="add-password" onclick="togglePopup();">
     <i class="fas fa-key"></i>
-    <div class="title"><h3>Add your first password</h3></div>
-    <button data-modal-target="#modal">Open Modal</button>
+    <div class="title"><h3>Add a New Password</h3></div>
+<button id="add-password" data-modal-target="#modal">
+  <i class="fas fa-plus-circle"></i>
+  Add a Password
+</button>
 <div class="modal" id="modal">
 <div class="modal-header">
     <button data-close-button class="close-button">&times;</button>
 </div>
 <div class="modal-body">
-    <div>
+    <div id="form-container">
         <h2>Add Password</h2>
-            <!-- <span class="close" onclick="closePopup()">&times;</span> -->
-            <p>Select a type of password to store:</p>
+        <button class="go-back-btn" data-close-button>← Go Back</button>
+        <p>Select a type of password to store:</p>
             <ul>
                 <li onclick="showForm('card')">Card</li>
                 <li onclick="showForm('login')">Logins</li>
@@ -117,18 +96,19 @@
                 <li onclick="showForm('notes')">Notes</li>
                 <li onclick="showForm('ssh')">SSH</li>
             </ul>
-</div>
-</div>
+        </div>
+    </div>
 </div>
 <div id="overlay"></div>
 
         <div class="action-card" id="import-passwords">
             <i class="fas fa-file-import"></i>
             <div>
-            <h3>Import your existing passwords</h3>
+            <h3><a href="importPasswords.html">Import your existing passwords</a></h3>
             <p>Save time. Import your passwords from another service.</p>
             </div>
         </div>
+
         <div class="action-card" id="add-extension">
             <i class="fas fa-shield-alt"></i><i class="fas fa-plus"></i>
             <div>
@@ -200,6 +180,8 @@
 
 </div>
 <script type="module" src="script.js"></script>
+<script type="module" src="importPasswords.js"></script>
+
 
 </body>
 </html>

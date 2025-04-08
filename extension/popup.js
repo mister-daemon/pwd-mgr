@@ -34,7 +34,8 @@ document.querySelectorAll('.tab-button').forEach(button => {
 
 // Save login
 document.getElementById('save-login').addEventListener('click', (event) => {
-    event.preventDefault();
+    event.preventDefault(); // Prevent default form submission
+
     const website = document.getElementById('login-website').value;
     const username = document.getElementById('login-username').value;
     const password = document.getElementById('login-password').value;
@@ -48,6 +49,10 @@ document.getElementById('save-login').addEventListener('click', (event) => {
         loadLogins();
         });
     });
+        // Clear the input fields after saving
+        document.getElementById('login-website').value = '';
+        document.getElementById('login-username').value = '';
+        document.getElementById('login-password').value = '';
     }
 });
 
@@ -93,7 +98,8 @@ setInterval(() => {
 });
 
 function saveCard(event) {
-    event.preventDefault();
+    event.preventDefault(); // Prevent default form submission
+
     const cardNumber = document.getElementById('card-number').value;
     const cardExpiry = document.getElementById('card-expiry').value;
     const cardCVV = document.getElementById('card-cvv').value;
@@ -103,13 +109,18 @@ function saveCard(event) {
             cards.push({ cardNumber, cardExpiry, cardCVV });
             chrome.storage.sync.set({ cards }, () => {
                 console.log('Card saved:', { cardNumber, cardExpiry, cardCVV });
+                // Clear the input fields after saving
+                document.getElementById('card-number').value = '';
+                document.getElementById('card-expiry').value = '';
+                document.getElementById('card-cvv').value = '';
             });
         });
     }
 }
 
 function saveIdentity(event) {
-    event.preventDefault();
+    event.preventDefault(); // Prevent default form submission
+
     const fullName = document.getElementById('full-name').value;
     const email = document.getElementById('email').value;
     const phone = document.getElementById('phone').value;
@@ -119,13 +130,18 @@ function saveIdentity(event) {
             identities.push({ fullName, email, phone });
             chrome.storage.sync.set({ identities }, () => {
                 console.log('Identity saved:', { fullName, email, phone });
+                // Clear the input fields after saving
+                document.getElementById('full-name').value = '';
+                document.getElementById('email').value = '';
+                document.getElementById('phone').value = '';
             });
         });
     }
 }
 
 function saveNote(event) {
-    event.preventDefault();
+    event.preventDefault(); // Prevent default form submission
+
     const noteTitle = document.getElementById('note-title').value;
     const noteContent = document.getElementById('note-content').value;
     if (noteTitle && noteContent) {
@@ -134,13 +150,17 @@ function saveNote(event) {
             notes.push({ noteTitle, noteContent });
             chrome.storage.sync.set({ notes }, () => {
                 console.log('Note saved:', { noteTitle, noteContent });
+                // Clear the input fields after saving
+                document.getElementById('note-title').value = '';
+                document.getElementById('note-content').value = '';
             });
         });
     }
 }
 
 function saveSSHKey(event) {
-    event.preventDefault();
+    event.preventDefault(); // Prevent default form submission
+
     const sshKeyTitle = document.getElementById('ssh-key-title').value;
     const sshKey = document.getElementById('ssh-key').value;
     if (sshKeyTitle && sshKey) {
@@ -149,6 +169,9 @@ function saveSSHKey(event) {
             sshKeys.push({ sshKeyTitle, sshKey });
             chrome.storage.sync.set({ sshKeys }, () => {
                 console.log('SSH Key saved:', { sshKeyTitle, sshKey });
+                // Clear the input fields after saving
+                document.getElementById('ssh-key-title').value = '';
+                document.getElementById('ssh-key').value = '';
             });
         });
     }

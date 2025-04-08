@@ -1,4 +1,4 @@
-/* General Reset */
+  /* General Reset */
 /* * {
   margin: 0;
   padding: 0;
@@ -9,7 +9,7 @@
 body {
   display: flex;
   height: 100vh;
-  overflow: hidden;
+  overflow: auto;
 }
 
 .container {
@@ -23,8 +23,6 @@ body {
   display: flex;
   flex-direction: column;
   padding: 20px; /* Creates separation from the sidebar */
-  /* padding: 2rem;
-  font-family: Arial, sans-serif; */
 }
 
 h2 {
@@ -40,13 +38,41 @@ p {
 
 /* Top Navigation */
 .top-nav {
-  background-color: #e74c3c; /* Color of the navigation bar */
+  background-color: #458cff; /* Color of the navigation bar */
   color: white;
   padding: 10px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   border-radius: 5px;
+  width: 100%; /* Ensure it covers the full width */
+  position: relative; /* Ensure it stays at the top */
+  z-index: 1000; /* Bring it above other elements */
+  margin: 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#go-back-button {
+  background-color: #fff;
+  color: #458cff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-right: 10px;
+}
+
+#go-back-button:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-1px);
+}
+
+.main-content {
+  width: 100%;
+  margin: 0;
+  padding: 0;
 }
 
 .top-nav h1 {
@@ -264,9 +290,6 @@ p {
   font-size: 14px;
 }
 
-
-
-
 .card-icon {
   width: 50px;
   height: 50px;
@@ -319,18 +342,6 @@ p {
   margin-bottom: 0.5rem;
 }
 
-/* .step-number {
-  display: inline-block;
-  background: #007bff;
-  color: #fff;
-  width: 30px;
-  height: 30px;
-  line-height: 30px;
-  text-align: center;
-  border-radius: 50%;
-  font-size: 1rem;
-  font-weight: bold;
-} */
 .step .step-number {
   background-color: #3498db;
   color: white;
@@ -363,6 +374,24 @@ p {
   padding: 1.5rem;
   background: #fff;
   border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+#import-button {
+  display: block;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #458cff 0%, #3498db 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .upload-box img {
@@ -385,15 +414,182 @@ button#back-button {
   margin-bottom: 15px;
   border-radius: 5px;
 }
-/* add password popup section*/
-/* *, *::after, *::before {
-  box-sizing: border-box;
-} */
 
+/* Password Type Selection List */
+#form-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#form-container ul li {
+  padding: 0.8rem 1rem;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  border: 1px solid #e0e0e0;
+}
+
+#form-container ul li:hover {
+  background-color: #e9f5ff;
+  border-color: #b8d8f8;
+  transform: translateX(3px);
+}
+
+#form-container ul li:active {
+  background-color: #d0e7ff;
+}
+
+#form-container ul li::before {
+  content: "→";
+  margin-right: 0.8rem;
+  color: #3498db;
+  font-weight: bold;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+#form-container ul li:hover::before {
+  opacity: 1;
+}
+
+/* Go Back Button */
+.go-back-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: #3498db;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.go-back-btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* Form Container Styles */
+#form-container {
+  position: relative;
+}
+#form-container,
+.form-section {
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border: 1px solid #e0e0e0;
+}
+
+#form-container h3,
+.form-section h3 {
+  margin-top: 0;
+  color: #2c3e50;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.form-group,
+#form-container .form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label,
+#form-container label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #34495e;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select,
+#form-container input,
+#form-container textarea,
+#form-container select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+  margin-bottom: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+#form-container input:focus,
+#form-container textarea:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.btn,
+#form-container button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 1rem;
+}
+
+.btn-primary,
+#form-container button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+}
+
+.btn-primary:hover,
+#form-container button:hover {
+  background-color: #2980b9;
+}
+
+.btn-secondary {
+  background-color: #ecf0f1;
+  color: #7f8c8d;
+  border: 1px solid #bdc3c7;
+}
+
+.btn-secondary:hover {
+  background-color: #d5dbdb;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+/* Specific form section tweaks */
+#card-form .form-group:last-child,
+#login-form .form-group:last-child,
+#form-container textarea {
+  min-height: 120px;
+  resize: vertical;
+  margin-bottom: 0;
+}
+
+/* Add password popup section */
 .modal {
   position: fixed;
-  top: 600px;
-  left: 60%;
+  top: 50%; /* Center vertically */
+  left: 50%; /* Center horizontally */
   transform: translate(-50%, -50%) scale(0);
   transition: 200ms ease-in-out;
   border: 1px solid black;
@@ -432,8 +628,6 @@ button#back-button {
 
 .modal-body {
   padding: 10px 15px;
-
-
 }
 
 #overlay {
@@ -445,10 +639,264 @@ button#back-button {
   right: 0;
   bottom: 0;
   background-color: rgba(0, 0, 0, .5);
-  pointer-events: none;
+  pointer-events: none; /* Prevents interaction when not active */
 }
 
 #overlay.active {
   opacity: 1;
-  pointer-events: all;
+  pointer-events: all; /* Allows interaction when active */
+}
+
+/* Import Button Styles */
+#add-password-button {
+  background: linear-gradient(135deg, #458cff 0%, #3498db 100%);
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 2rem auto;
+  width: fit-content;
+}
+
+#add-password-button:hover {
+  background: linear-gradient(135deg, #3a7de8 0%, #2980b9 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+#add-password-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#add-password-button i {
+  font-size: 1.2rem;
+}
+
+#import-button:hover {
+  background: linear-gradient(135deg, #3a7de8 0%, #2980b9 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+#import-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Browse Link Styles */
+#browse-link {
+  color: #458cff;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+#browse-link:hover {
+  color: #3a7de8;
+  text-decoration: underline;
+}
+
+/* Enhanced Password List Styles */
+#password-list {
+  margin-top: 2rem;
+  padding: 0;
+  list-style: none;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.password-type-header {
+  color: #2c3e50;
+  font-size: 1.4rem;
+  margin: 2rem 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e0e0e0;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.password-entry {
+  padding: 1.5rem;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+  transition: all 0.2s ease;
+  border-left: 6px solid transparent;
+  display: grid;
+  gap: 1rem;
+}
+
+.password-entry:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+.password-card {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #2c3e50;
+}
+
+.card-body {
+  display: grid;
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.field label {
+  font-weight: 600;
+  color: #34495e;
+}
+
+.field span {
+  word-break: break-all;
+}
+
+.password-field {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.password-display {
+  letter-spacing: 2px;
+}
+
+.show-password, .copy-btn {
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.show-password {
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+}
+
+.show-password:hover {
+  background-color: #e0e0e0;
+}
+
+.copy-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.copy-btn:hover {
+  background-color: #2980b9;
+}
+
+.card-footer {
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #eee;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Type-specific colors */
+
+/* Add Password Button Styles */
+button#add-password {
+  background: linear-gradient(135deg, #458cff 0%, #3498db 100%);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 2rem auto;
+  width: fit-content;
+}
+
+button#add-password:hover {
+  background: linear-gradient(135deg, #3a7de8 0%, #2980b9 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+button#add-password:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+button#add-password i {
+  font-size: 1.2rem;
+}
+.password-entry.login {
+  border-left-color: #3498db;
+  background-color: #f5fbff;
+}
+
+.password-entry.card {
+  border-left-color: #e74c3c;
+  background-color: #fff5f5;
+}
+
+.password-entry.ssh {
+  border-left-color: #2ecc71;
+  background-color: #f0fff4;
+}
+
+.password-entry.identity {
+  border-left-color: #9b59b6;
+  background-color: #f9f0ff;
+}
+
+.password-entry.note {
+  border-left-color: #f39c12;
+  background-color: #fff9e6;
 }
